@@ -1,0 +1,31 @@
+name: mishkat
+description: مشكاة - أذكار وسبحة
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: 2.3.2
+  flutter_local_notifications: 17.2.4
+  timezone: 0.9.4
+  flutter_tts: 4.0.2
+  share_plus: 10.0.2
+  image_picker: 1.1.2
+  path_provider: 2.1.4
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+  fonts:
+    - family: Amiri
+      fonts:
+        - asset: assets/fonts/Amiri-Regular.ttf
+        - asset: assets/fonts/Amiri-Bold.ttf
+          weight: 700
+    - family: AmiriQuran
+      fonts:
+        - asset: assets/fonts/AmiriQuran-Regular.ttf
